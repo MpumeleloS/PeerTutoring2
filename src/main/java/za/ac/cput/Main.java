@@ -1,17 +1,37 @@
 package za.ac.cput;
 
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+import za.ac.cput.domain.Student;
+import za.ac.cput.factory.StudentFactory;
+
+import java.time.LocalDate;
+
 public class Main {
-    static void main() {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        IO.println(String.format("Hello and welcome!"));
+    public static void main(String[] args) {
+        System.out.println("========================================");
+        System.out.println("Peer Tutoring Booking System Started!");
+        System.out.println("========================================\n");
 
         for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            IO.println("i = " + i);
+            Student student = StudentFactory.createStudent(
+                    "Student" + i,
+                    "LastName" + i,
+                    "student" + i + "@cput.ac.za",
+                    "081234567" + i,
+                    LocalDate.of(2000, 1, i)
+            );
+
+            System.out.println("Created Student " + i + ":");
+            System.out.println("  - ID: " + student.getStudentId());
+            System.out.println("  - Name: " + student.getFirstName() + " " + student.getLastName());
+            System.out.println("  - Email: " + student.getEmail());
+            System.out.println("  - Phone: " + student.getPhoneNumber());
+            System.out.println("  - Date of Birth: " + student.getDateOfBirth());
+            System.out.println("  - Registered: " + student.getRegistrationDate());
+            System.out.println();
         }
+
+        System.out.println("========================================");
+        System.out.println("Finished creating 5 students!");
+        System.out.println("========================================");
     }
 }
