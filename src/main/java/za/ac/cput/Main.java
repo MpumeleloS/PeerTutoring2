@@ -1,3 +1,10 @@
+/* Student.java
+Student model class for Peer Tutoring System
+ Author: Tsebo Moltinate Motsumi
+ Student Number: 230074189
+ Date: 16 March 2026
+ */
+
 package za.ac.cput;
 
 import za.ac.cput.domain.Student;
