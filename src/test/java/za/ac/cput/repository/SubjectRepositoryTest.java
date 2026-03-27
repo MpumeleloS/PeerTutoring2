@@ -18,7 +18,7 @@ class SubjectRepositoryTest {
 
     @BeforeAll
     static void setUp() {
-        repository = repository.getRepository();
+        repository = SubjectRepositorylmpl.getRepository();
         subject = SubjectFactory.createSubject(
                 "MAT281S",
                 "Mathematics 2",
