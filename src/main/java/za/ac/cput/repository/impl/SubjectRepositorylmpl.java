@@ -2,7 +2,7 @@ package za.ac.cput.repository.impl;
 
 /* SubjectRepositoryImpl.java
  * Implementation of SubjectRepository
- * Author: Zamabhele (230590845)
+ * Author: Zamabhele Mtshali (230590845)
  * Date: 23 March 2026
  */
 

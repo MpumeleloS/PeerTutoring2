@@ -2,7 +2,7 @@ package za.ac.cput.repository;
 
 /* SubjectRepository.java
  * Repository interface for Subject
- * Author: Zamabhele. (230590845)
+ * Author: Zamabhele Mtshali (230590845)
  * Date: 23 March 2026
  */
 
