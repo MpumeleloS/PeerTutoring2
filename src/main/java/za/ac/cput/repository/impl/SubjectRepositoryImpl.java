@@ -17,18 +17,18 @@ import java.util.Map;
 import java.util.Optional;
 import java.util.stream.Collectors;
 
-public class SubjectRepositorylmpl implements SubjectRepository {
+public class SubjectRepositoryImpl implements SubjectRepository {
 
-    private static SubjectRepositorylmpl repository = null;
+    private static SubjectRepositoryImpl repository = null;
     private final Map<Long, Subject> subjectDB;
 
-    private SubjectRepositorylmpl() {
+    private SubjectRepositoryImpl() {
         this.subjectDB = new HashMap<>();
     }
 
-    public static SubjectRepositorylmpl getRepository() {
+    public static SubjectRepositoryImpl getRepository() {
         if (repository == null) {
-            repository = new SubjectRepositorylmpl();
+            repository = new SubjectRepositoryImpl();
         }
         return repository;
     }

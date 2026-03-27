@@ -5,9 +5,17 @@ import za.ac.cput.util.Helper;
 
 public class SubjectFactory {
 
+    // unique ID generator
+    private static long idCounter = 1;
+
+    private static synchronized Long generateId() {
+        return idCounter++;
+    }
+
     // Existing 4-parameter method
     public static Subject createSubject(String code, String name,
                                         String description, int creditHours) {
+
         // Validation
         if (Helper.isNullOrEmpty(code)) {
             throw new IllegalArgumentException("Subject code required");
@@ -17,7 +25,7 @@ public class SubjectFactory {
             throw new IllegalArgumentException("Credit hours must be positive");
         }
 
-        Long id = Helper.generateLongId();
+        Long id = generateId();
 
         return new Subject.Builder()
                 .setSubjectId(id)
@@ -28,10 +36,11 @@ public class SubjectFactory {
                 .build();
     }
 
-    // NEW: 5-parameter method with department
+    // 5-parameter method with department
     public static Subject createSubject(String code, String name,
                                         String description, int creditHours,
                                         String department) {
+
         // Validation
         if (Helper.isNullOrEmpty(code)) {
             throw new IllegalArgumentException("Subject code required");
@@ -41,7 +50,7 @@ public class SubjectFactory {
             throw new IllegalArgumentException("Credit hours must be positive");
         }
 
-        Long id = Helper.generateLongId();
+        Long id = generateId();
 
         return new Subject.Builder()
                 .setSubjectId(id)
@@ -49,7 +58,7 @@ public class SubjectFactory {
                 .setName(Helper.capitalizeFirstLetter(name))
                 .setDescription(description)
                 .setCreditHours(creditHours)
-                .setDepartment(department)  // Added department
+                .setDepartment(department)
                 .build();
     }
 }

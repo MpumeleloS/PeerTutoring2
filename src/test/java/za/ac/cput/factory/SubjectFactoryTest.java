@@ -13,7 +13,6 @@ class SubjectFactoryTest {
 
     @BeforeAll
     static void setUp() {
-        // FIXED: Removed Long ID - factory generates it automatically
         // Using 5-parameter method with department
         subject1 = SubjectFactory.createSubject(
                 "ADP372S",                                    // code

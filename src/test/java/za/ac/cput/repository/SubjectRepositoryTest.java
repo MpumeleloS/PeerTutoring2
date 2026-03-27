@@ -3,7 +3,7 @@ package za.ac.cput.repository;
 import org.junit.jupiter.api.*;
 import za.ac.cput.domain.Subject;
 import za.ac.cput.factory.SubjectFactory;
-import za.ac.cput.repository.impl.SubjectRepositorylmpl;
+import za.ac.cput.repository.impl.SubjectRepositoryImpl;
 
 import java.util.List;
 import java.util.Optional;
@@ -13,12 +13,12 @@ import static org.junit.jupiter.api.Assertions.*;
 @TestMethodOrder(MethodOrderer.OrderAnnotation.class)
 class SubjectRepositoryTest {
 
-    private static SubjectRepositorylmpl repository;
+    private static SubjectRepositoryImpl repository;
     private static Subject subject;
 
     @BeforeAll
     static void setUp() {
-        repository = repository.getRepository();
+        repository = SubjectRepositoryImpl.getRepository();
         subject = SubjectFactory.createSubject(
                 "MAT281S",
                 "Mathematics 2",
