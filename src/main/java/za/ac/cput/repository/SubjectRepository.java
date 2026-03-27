@@ -2,7 +2,7 @@ package za.ac.cput.repository;
 
 /* SubjectRepository.java
  * Repository interface for Subject
- * Author: Zamabhele Mtshal (230590845)
+ * Author: [Your Name] ([Student Number])
  * Date: 23 March 2026
  */
 
@@ -16,4 +16,3 @@ public interface SubjectRepository extends IRepository<Subject, Long> {
     Subject findByCode(String code);
     List<Subject> findByNameContaining(String keyword);
 }
-
