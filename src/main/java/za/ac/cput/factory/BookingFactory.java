@@ -1,7 +1,7 @@
 package za.ac.cput.factory;
 
-/* BookingRepository.java
- * Repository interface for Booking
+/* BookingFactory.java
+ * Factory class for creating Booking objects
  * Author: Mpumelelo Sithole (230526934)
  */
 

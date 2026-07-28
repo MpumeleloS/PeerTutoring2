@@ -1,7 +1,7 @@
 package za.ac.cput.repository;
 
-/* BookingRepository.java
- * Repository interface for Booking
+/* BookingRepositoryTest.java
+ * Test class for BookingRepository
  * Author: Mpumelelo Sithole (230526934)
  */
 

@@ -1,7 +1,7 @@
 package za.ac.cput.domain;
 
-/* BookingRepository.java
- * Repository interface for Booking
+/* Booking.java
+ * Domain model class for Booking
  * Author: Mpumelelo Sithole (230526934)
  */
 
